@@ -1,0 +1,48 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "BJ",
+  "name": "Benin"
+ },
+ "at": "2026-12-05T08:26:36Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 16313,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11401,
+   "bytes": 899753
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 4912,
+   "bytes": 390612
+  }
+ ],
+ "bytes": 1290365,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 13726,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 13224,
+    "bytes": 899734
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 502,
+    "bytes": 34093
+   }
+  ],
+  "bytes": 933827,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-bj",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
