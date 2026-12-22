@@ -4,46 +4,70 @@
   "iso": "BJ",
   "name": "Benin"
  },
- "at": "2026-12-05T08:26:36Z",
+ "at": "2026-12-22T10:44:55Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 16313,
+ "count": 25416,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 11401,
-   "bytes": 899753
+   "count": 12102,
+   "bytes": 899754,
+   "south": 6.2396,
+   "north": 6.5326
   },
   {
    "file": "places/part-0002.json",
-   "count": 4912,
-   "bytes": 390612
+   "count": 12560,
+   "bytes": 899760,
+   "south": 6.5325,
+   "north": 11.1118
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 754,
+   "bytes": 50533,
+   "south": 11.114,
+   "north": 13.416
   }
  ],
- "bytes": 1290365,
+ "bytes": 1850047,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
-  "count": 13726,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 13725,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 13224,
-    "bytes": 899734
+    "bytes": 899730,
+    "south": 6.2379,
+    "north": 11.419
    },
    {
     "file": "cities/part-0002.json",
-    "count": 502,
-    "bytes": 34093
+    "count": 501,
+    "bytes": 34019,
+    "south": 11.4189,
+    "north": 12.4164
    }
   ],
-  "bytes": 933827,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 933749
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T10:44:55Z",
+  "count": 273,
+  "routes": 1,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-bj",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 2478
+ "cells": 4090
 }

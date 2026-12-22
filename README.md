@@ -4,8 +4,9 @@ The named places and the cities of **Benin** (BJ), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 16,313 places in 2 part(s) of this repository
-- 13,726 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 25,416 places in 3 part(s) of this repository
+- 13,725 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 273 transport stops and 1 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **25 cities**, **217 towns** and 13,484 smaller settlements, 13,726 rows in all:
+The cities and towns this repository names — **25 cities**, **217 towns** and 13,483 smaller settlements, 13,725 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -73,7 +74,7 @@ The cities and towns this repository names — **25 cities**, **217 towns** and 
 | Avlékété | town | 6.3484 | 2.2040 |
 | Avrankou | town | 6.5564 | 2.6551 |
 | Awonou | town | 6.7596 | 2.5510 |
-| Badou | town | 10.8957 | 2.7349 |
+| Badou | town | 10.8957 | 2.7350 |
 | Bagou | town | 10.8133 | 2.7233 |
 | Banigbé | town | 6.6469 | 2.7065 |
 | Bassila | town | 9.0075 | 1.6642 |
@@ -140,7 +141,7 @@ The cities and towns this repository names — **25 cities**, **217 towns** and 
 | Gomè-Sota | town | 6.5863 | 2.5885 |
 | Goro | town | 8.9761 | 2.4978 |
 | Goumori | town | 11.1796 | 2.2990 |
-| Gouré Tèpa | town | 10.1226 | 2.9892 |
+| Gouré Tèpa | town | 10.1231 | 2.9905 |
 | Grand-Popo | town | 6.2764 | 1.8067 |
 | Guessou-Banm Taka | town | 10.0417 | 2.6474 |
 | Guinagourou | town | 9.5653 | 2.9500 |
@@ -190,7 +191,7 @@ The cities and towns this repository names — **25 cities**, **217 towns** and 
 | Massi | town | 6.9713 | 2.2408 |
 | Materi | town | 10.6962 | 1.0631 |
 | Morou | town | 10.6369 | 3.3182 |
-| name unknown | town | 10.1816 | 3.0105 |
+| name unknown | town | 10.1815 | 3.0108 |
 | Onigbolo | town | 7.1621 | 2.6529 |
 | Ouaké | town | 9.6642 | 1.3859 |
 | Oudougba | town | 8.5001 | 2.4062 |
@@ -259,7 +260,7 @@ The cities and towns this repository names — **25 cities**, **217 towns** and 
 | Zoungamè | town | 6.4513 | 2.5437 |
 | Zoungbonou | town | 6.5652 | 1.8175 |
 | Zoungou-Pantrossi | town | 10.7327 | 2.9789 |
-| Zè | town | 6.7181 | 2.2830 |
+| Zè | town | 6.7202 | 2.2879 |
 | Zè | town | 6.7222 | 2.2883 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":7.32,"west":2.08,"north":7.33,"east":2.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/809265907",7.32144,2.08095,"","amenity/school"],["node/7566899737",7.32512,2.08344,"Dan","public_transport/station"]]}

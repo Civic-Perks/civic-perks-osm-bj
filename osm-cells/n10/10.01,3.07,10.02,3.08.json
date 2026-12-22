@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.01,"west":3.07,"north":10.02,"east":3.08},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/738203899",10.01975,3.07074,"","amenity/hospital"],["node/6912172349",10.01984,3.07056,"","man_made/water_well"]]}
